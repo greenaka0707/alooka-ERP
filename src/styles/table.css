@@ -1,0 +1,279 @@
+.card {
+  overflow: visible;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  overflow-y: visible;
+  position: relative;
+}
+
+#itemBody,
+#itemBody tr,
+#itemBody td {
+  overflow: visible;
+}
+
+.ts-wrapper {
+  position: relative;
+}
+
+.ts-dropdown {
+  z-index: 9999;
+}
+.table,
+.table-wrapper table {
+  width: 100%;
+  min-width: 900px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.table th,
+.table td {
+  box-sizing: border-box;
+  padding: 12px 8px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+#itemBody td {
+  overflow: visible !important;
+}
+/* =========================
+   HEAD
+   ========================= */
+
+.table th {
+  position: relative;
+  background: #f8fafc; /* Background sedikit berbeda agar header tegas */
+
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+/* =========================
+   BODY
+   ========================= */
+
+.table td {
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+  color: #1e293b;
+}
+
+.table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background: rgba(37, 99, 235, 0.04);
+}
+
+.table td.col-no,
+.table th.col-no {
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+/* =========================
+   COLUMN WIDTH (STRICT)
+   ========================= */
+
+/* Kolom No dibuat ramping */
+.col-no {
+  width: 40px !important;
+
+  min-width: 40px !important;
+
+  max-width: 40px !important;
+}
+
+.col-name {
+  width: 280px !important;
+}
+
+.col-code {
+  width: 120px;
+}
+
+/* Nama produk diberikan ruang paling luas */
+
+.col-category {
+  width: 150px;
+}
+
+.col-unit {
+  width: 80px;
+}
+
+.col-status {
+  width: 100px;
+}
+
+.col-stock,
+.col-asset,
+.col-price {
+  width: 140px;
+}
+
+/* Kolom aksi dibuat pas untuk 3 ikon */
+.col-action {
+  width: 110px;
+}
+
+/* =========================
+   TABLE ACTIONS & ICONS
+   ========================= */
+
+.table-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px; /* Jarak antar tombol */
+}
+
+.table-icon {
+  border: none;
+  background: transparent;
+  /* Ukuran tombol tetap nyaman diklik */
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #64748b;
+}
+
+/* Ukuran ikon diperkecil agar elegan */
+.table-icon i,
+.table-icon svg {
+  font-size: 16px !important;
+  width: 16px;
+  height: 16px;
+}
+
+.table-icon:hover {
+  background: #f1f5f9;
+}
+
+/* Warna Hover Spesifik */
+.btn-view:hover {
+  color: #2563eb;
+}
+.btn-edit:hover {
+  color: #059669;
+}
+.btn-delete:hover {
+  color: #dc2626;
+}
+
+/* =========================
+   ALIGNMENT & UTILS
+   ========================= */
+
+.text-center {
+  text-align: center;
+}
+.text-right {
+  text-align: right;
+}
+
+/* Badge Status agar lebih cantik */
+.badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.badge-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* =========================
+   PAGINATION & FOOTER
+   ========================= */
+
+.table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.table-info {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.pagination {
+  display: flex;
+  gap: 4px;
+}
+
+.pagination-button {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 6px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pagination-button:hover:not(.active) {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.pagination-button.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+
+/* SCROLLBAR CUSTOM */
+.table-wrapper::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.table-wrapper::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .filter-bar {
+    overflow-x: auto;
+  }
+
+  .table-wrapper {
+    cursor: grab;
+  }
+
+  .page-content .table,
+  .page-content .card .table,
+  .table {
+    min-width: 760px;
+    table-layout: fixed;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 8px;
+  }
+}

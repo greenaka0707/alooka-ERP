@@ -1,0 +1,134 @@
+<div class="page-container arus-stok-page">
+  <div class="page-breadcrumb">
+    <button type="button" class="breadcrumb-link" data-route="/">Dashboard</button>
+    <span class="breadcrumb-separator">/</span>
+    <span class="breadcrumb-current">Arus Stok</span>
+  </div>
+
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Arus Stok</h1>
+      <p class="page-subtitle">Pantau semua pergerakan stok dan saldo secara real-time dengan tampilan laporan yang bersih.</p>
+    </div>
+
+    <div class="page-actions">
+      <button type="button" class="btn btn-secondary" id="btnResetFilter">Reset Filter</button>
+      <button type="button" class="btn btn-primary" id="btnExportStok">Export</button>
+    </div>
+  </div>
+
+  <section class="filter-panel card">
+    <div class="filter-row">
+      <div class="filter-field">
+        <label for="filterStartDate">Dari Tanggal</label>
+        <input id="filterStartDate" type="date" class="toolbar-input" />
+      </div>
+
+      <div class="filter-field">
+        <label for="filterEndDate">Sampai Tanggal</label>
+        <input id="filterEndDate" type="date" class="toolbar-input" />
+      </div>
+
+      <div class="filter-field">
+        <label for="filterProduct">Produk</label>
+        <select id="filterProduct" class="toolbar-input"></select>
+      </div>
+
+      <div class="filter-field">
+        <label for="filterType">Tipe Transaksi</label>
+        <select id="filterType" class="toolbar-input">
+          <option value="Semua">Semua</option>
+          <option value="Masuk">Masuk</option>
+          <option value="Keluar">Keluar</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="filter-row">
+      <div class="filter-field filter-field--grow">
+        <label for="filterReference">No Referensi</label>
+        <input id="filterReference" type="text" class="toolbar-input" placeholder="Cari nomor referensi..." />
+      </div>
+
+      <div class="filter-field filter-field--grow">
+        <label for="filterSearch">Cari Produk atau Sumber</label>
+        <input id="filterSearch" type="text" class="toolbar-input" placeholder="Search..." />
+      </div>
+    </div>
+  </section>
+
+  <section class="summary-grid">
+    <article class="summary-card summary-card--in">
+      <div class="summary-label">Total Masuk</div>
+      <div class="summary-value" id="summaryTotalMasuk">Rp 0</div>
+    </article>
+
+    <article class="summary-card summary-card--out">
+      <div class="summary-label">Total Keluar</div>
+      <div class="summary-value" id="summaryTotalKeluar">Rp 0</div>
+    </article>
+
+    <article class="summary-card summary-card--balance">
+      <div class="summary-label">Saldo Movement</div>
+      <div class="summary-value" id="summarySaldoMovement">Rp 0</div>
+    </article>
+
+    <article class="summary-card summary-card--transactions">
+      <div class="summary-label">Total Transaksi</div>
+      <div class="summary-value" id="summaryTotalTransactions">0</div>
+    </article>
+  </section>
+
+  <section class="table-card card">
+    <div class="table-card__header">
+      <div>
+        <div class="table-card__title">Detail Arus Stok</div>
+        <div class="table-card__subtitle">Sticky header, responsive scroll, dan ringkasan data kompak.</div>
+      </div>
+      <div class="table-card__meta" id="stokTableInfo">Menampilkan 0 data</div>
+    </div>
+
+    <div class="table-wrapper">
+      <table class="table arus-stok-table">
+        <colgroup>
+          <col class="col-date" />
+          <col class="col-ref" />
+          <col class="col-type" />
+          <col class="col-source" />
+          <col class="col-product" />
+          <col class="col-qty" />
+          <col class="col-qty" />
+          <col class="col-balance" />
+          <col class="col-currency" />
+          <col class="col-note" />
+        </colgroup>
+
+        <thead>
+          <tr>
+            <th class="text-center">Tanggal</th>
+            <th>No Ref</th>
+            <th>Tipe</th>
+            <th>Sumber</th>
+            <th>Nama Produk</th>
+            <th class="text-right">Masuk</th>
+            <th class="text-right">Keluar</th>
+            <th class="text-right">Saldo</th>
+            <th class="text-right">HPP</th>
+            <th>Keterangan</th>
+          </tr>
+        </thead>
+
+        <tbody id="arusStokTableBody">
+          <tr>
+            <td colspan="10" class="empty-cell">Memuat data...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="table-footer">
+      <div class="table-info" id="stokPaginationInfo">Menampilkan 0 dari 0 data</div>
+      <div class="pagination" id="stokPagination"></div>
+    </div>
+  </section>
+</div>

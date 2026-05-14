@@ -1,0 +1,96 @@
+<div class="page-container">
+  <!-- HEADER -->
+  <div class="detail-header">
+    <!-- LEFT -->
+    <div>
+      <button class="btn-back" onclick="window.navigate('/pembelian')">Kembali</button>
+
+      <h1 class="page-title">Detail Pembelian</h1>
+
+      <p class="page-subtitle" id="invoiceText">PO -</p>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="detail-actions">
+      <button class="btn-outline" id="btnEdit">Edit</button>
+
+      <button class="btn-outline" id="btnPrint">Print</button>
+
+      <button class="btn-danger" id="btnDelete">Void</button>
+    </div>
+  </div>
+
+  <!-- INFO GRID -->
+  <div class="detail-grid">
+    <!-- LEFT -->
+    <div class="card">
+      <div class="section-title">Informasi Pembelian</div>
+
+      <div class="detail-list">
+        <div class="detail-item">
+          <span>Supplier</span>
+
+          <strong id="customerText"> - </strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Tanggal</span>
+
+          <strong id="tanggalText"> - </strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Pembayaran</span>
+
+          <strong id="pembayaranText"> - </strong>
+        </div>
+
+        <div class="detail-item">
+          <span>Status</span>
+
+          <strong id="statusText"> - </strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="card">
+      <div class="section-title">Ringkasan</div>
+
+      <div class="detail-list">
+        <div class="detail-item">
+          <span>Total</span>
+
+          <strong id="totalText"> Rp 0 </strong>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ITEMS -->
+  <div class="card">
+    <div class="section-title">Detail Produk</div>
+
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Produk</th>
+
+            <th>Qty</th>
+
+            <th>Harga</th>
+
+            <th>Subtotal</th>
+          </tr>
+        </thead>
+
+        <tbody id="detailItemBody">
+          <tr>
+            <td colspan="4" class="empty-cell">Tidak ada data</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

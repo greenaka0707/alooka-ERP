@@ -1,0 +1,338 @@
+.form-layout {
+  display: grid;
+
+  grid-template-columns: minmax(0, 1fr) 320px;
+
+  gap: 20px;
+
+  align-items: start;
+}
+
+.form-main {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+
+  min-width: 0;
+}
+
+.form-sidebar {
+  position: relative;
+}
+
+.sticky-card {
+  position: sticky;
+
+  top: 20px;
+}
+
+/* =========================
+   FORM GRID
+========================= */
+
+.form-grid.cols-2 {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 16px;
+}
+
+.keterangan-group {
+  grid-column: span 3;
+}
+
+.keterangan-group textarea {
+  min-height: 60px;
+
+  max-height: 100px;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+.section-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+
+  gap: 12px;
+}
+
+/* =========================
+   SUMMARY
+========================= */
+
+.summary-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+.summary-item {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  font-size: 14px;
+}
+
+.summary-item.total {
+  padding-top: 16px;
+
+  margin-top: 4px;
+
+  border-top: 1px solid #e2e8f0;
+
+  font-size: 16px;
+
+  font-weight: 700;
+}
+
+.summary-input {
+  width: 120px;
+
+  text-align: right;
+}
+
+.subtotal-text {
+  font-weight: 600;
+}
+
+/* =========================
+   BUTTON DELETE
+========================= */
+
+.btn-delete-item {
+  width: 36px;
+
+  height: 36px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #fee2e2;
+
+  color: #dc2626;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.btn-delete-item:hover {
+  background: #fecaca;
+}
+
+/* =========================
+   EMPTY ROW
+========================= */
+
+.empty-row td {
+  text-align: center;
+
+  padding: 32px;
+
+  color: #94a3b8;
+}
+
+/* =========================
+   TOM SELECT
+========================= */
+
+.ts-wrapper {
+  width: 100%;
+
+  padding: 0 !important;
+}
+
+.ts-wrapper.single .ts-control {
+  min-height: 40px !important;
+
+  height: 40px !important;
+
+  padding: 0 12px !important;
+
+  border: 1px solid #dbe1ea !important;
+
+  border-radius: 12px !important;
+
+  background: #fff !important;
+
+  box-shadow: none !important;
+
+  display: flex !important;
+
+  align-items: center !important;
+}
+
+.ts-control > input {
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  font-size: 13px !important;
+
+  color: #0f172a !important;
+}
+
+.ts-control.focus {
+  border-color: #2563eb !important;
+
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08) !important;
+}
+
+.ts-dropdown {
+  margin-top: 6px;
+
+  border-radius: 12px !important;
+
+  border: 1px solid #e2e8f0 !important;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.ts-dropdown .option {
+  padding: 10px 12px;
+
+  font-size: 13px;
+}
+
+.ts-dropdown .active {
+  background: #eff6ff !important;
+
+  color: #2563eb !important;
+}
+
+/* REMOVE DEFAULT STYLE */
+
+.ts-wrapper.single.input-active .ts-control {
+  cursor: text;
+}
+
+.ts-wrapper.multi .ts-control,
+.ts-wrapper.single .ts-control {
+  background-image: none !important;
+}
+
+/* =========================
+   HILANGKAN DOUBLE STYLE
+========================= */
+
+.ts-wrapper.single .ts-control,
+.ts-wrapper.multi .ts-control {
+  background-image: none !important;
+}
+
+.ts-wrapper.single.input-active .ts-control {
+  cursor: text;
+}
+
+/* =========================
+   PRODUK TABLE
+========================= */
+
+#itemBody .ts-control {
+  min-height: 38px !important;
+
+  height: 38px;
+}
+
+#itemBody .input {
+  height: 38px;
+}
+
+/* =========================
+   STATUS BAYAR
+========================= */
+
+.status-bayar {
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+.status-bayar.lunas {
+  color: #16a34a;
+}
+
+.status-bayar.pending {
+  color: #dc2626;
+}
+
+/* =========================
+   TABLE OVERFLOW FIX
+========================= */
+
+#itemBody tr,
+#itemBody td {
+  position: relative;
+}
+
+/* =========================
+   TOM SELECT DROPDOWN
+========================= */
+
+.ts-wrapper {
+  position: relative;
+}
+
+.ts-dropdown {
+  z-index: 99999 !important;
+
+  position: absolute !important;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 1100px) {
+  .form-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sticky-card {
+    position: static;
+  }
+
+  .form-grid.cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .keterangan-group {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-grid.cols-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .keterangan-group {
+    grid-column: span 1;
+  }
+
+  .section-header {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+}

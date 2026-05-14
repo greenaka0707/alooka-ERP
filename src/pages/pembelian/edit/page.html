@@ -1,0 +1,198 @@
+<div class="page-container">
+  <!-- HEADER -->
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Edit Pembelian</h1>
+
+      <p class="page-subtitle">Update transaksi pembelian</p>
+    </div>
+
+    <div class="header-actions">
+      <button class="btn-outline" onclick="window.navigate('/pembelian')">Kembali</button>
+
+      <button class="btn-primary" id="btnSimpan">Update Pembelian</button>
+    </div>
+  </div>
+
+  <!-- FORM -->
+  <div class="form-layout">
+    <!-- LEFT -->
+    <div class="form-main">
+      <!-- INFORMASI -->
+      <div class="card">
+        <div class="section-title">Informasi Pembelian</div>
+
+        <div class="form-grid cols-3">
+          <!-- NO PO -->
+          <div class="form-group">
+            <label>No PO</label>
+
+            <input type="text" class="input" id="noPO" readonly />
+          </div>
+
+          <!-- TANGGAL -->
+          <div class="form-group">
+            <label>Tanggal</label>
+
+            <input type="date" class="input" id="tanggal" />
+          </div>
+
+          <!-- SUPPLIER -->
+          <div class="form-group">
+            <label>Supplier</label>
+
+            <select class="input" id="supplier">
+              <option value="">Pilih supplier</option>
+            </select>
+          </div>
+
+          <!-- PEMBAYARAN -->
+          <div class="form-group">
+            <label>Pembayaran</label>
+
+            <select class="input" id="pembayaran">
+              <option value="CASH">CASH</option>
+
+              <option value="TRANSFER">TRANSFER</option>
+
+              <option value="TEMPO">TEMPO</option>
+            </select>
+          </div>
+
+          <!-- BANK -->
+          <div class="form-group">
+            <label>Bank / Kas</label>
+
+            <select class="input" id="bank">
+              <option value="">Pilih bank</option>
+
+              <option value="CASH">CASH</option>
+
+              <option value="BCA">BCA</option>
+
+              <option value="MANDIRI">MANDIRI</option>
+            </select>
+          </div>
+
+          <!-- STATUS -->
+          <div class="form-group">
+            <label>Status Pembelian</label>
+
+            <select class="input" id="status">
+              <option value="Pending">Pending</option>
+
+              <option value="Diproses">Diproses</option>
+
+              <option value="Selesai">Selesai</option>
+            </select>
+          </div>
+
+          <!-- JATUH TEMPO -->
+          <div class="form-group">
+            <label>Jatuh Tempo</label>
+
+            <input type="date" class="input" id="jatuhTempo" />
+          </div>
+
+          <!-- KETERANGAN -->
+          <div class="form-group keterangan-group">
+            <label>Keterangan</label>
+
+            <textarea class="input textarea" id="keterangan" rows="2" placeholder="Catatan transaksi..."></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- DETAIL PRODUK -->
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">Detail Produk</div>
+
+          <button class="btn-outline" id="btnTambahItem">Tambah Produk</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Produk</th>
+
+                <th width="110">Qty</th>
+
+                <th width="160">Harga</th>
+
+                <th width="150">Diskon</th>
+
+                <th width="180">Subtotal</th>
+
+                <th width="70">Aksi</th>
+              </tr>
+            </thead>
+
+            <tbody id="itemBody">
+              <!-- Dynamic -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="form-sidebar">
+      <div class="card sticky-card">
+        <div class="section-title">Ringkasan</div>
+
+        <div class="summary-list">
+          <!-- SUBTOTAL -->
+          <div class="summary-item">
+            <span>Subtotal</span>
+
+            <strong id="subtotalText"> Rp 0 </strong>
+          </div>
+
+          <!-- DISKON -->
+          <div class="summary-item">
+            <span>Diskon</span>
+
+            <strong id="diskonText"> Rp 0 </strong>
+          </div>
+
+          <!-- ONGKIR -->
+          <div class="summary-item">
+            <span>Ongkir</span>
+
+            <input type="number" class="input summary-input" id="ongkir" value="0" />
+          </div>
+
+          <!-- BAYAR -->
+          <div class="summary-item">
+            <span>Bayar</span>
+
+            <input type="number" class="input summary-input" id="bayar" value="0" />
+          </div>
+
+          <!-- SISA -->
+          <div class="summary-item">
+            <span>Sisa</span>
+
+            <strong id="sisaText"> Rp 0 </strong>
+          </div>
+
+          <!-- STATUS -->
+          <div class="summary-item">
+            <span>Status</span>
+
+            <strong id="statusLunasText" class="status-bayar pending"> Belum Lunas </strong>
+          </div>
+
+          <!-- TOTAL -->
+          <div class="summary-item total">
+            <span>Total</span>
+
+            <strong id="totalText"> Rp 0 </strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

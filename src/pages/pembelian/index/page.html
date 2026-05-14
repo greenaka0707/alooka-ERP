@@ -1,0 +1,126 @@
+<div class="page-container">
+  <!-- HEADER -->
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Pembelian</h1>
+
+      <p class="page-subtitle">Kelola transaksi pembelian</p>
+    </div>
+
+    <button class="btn-primary" onclick="window.navigate('/pembelian/create')">Tambah Pembelian</button>
+  </div>
+
+  <!-- FILTER -->
+  <div class="filter-bar">
+    <!-- LEFT -->
+    <div class="page-tabs">
+      <button class="tab-button active" data-status="Pending">Pending</button>
+
+      <button class="tab-button" data-status="Diproses">Diproses</button>
+
+      <button class="tab-button" data-status="Selesai">Selesai</button>
+
+      <button class="tab-button" data-status="Void">Void</button>
+
+      <button class="tab-button" data-status="Semua">Semua</button>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="filter-actions">
+      <input type="date" class="toolbar-input" id="startDate" />
+
+      <input type="date" class="toolbar-input" id="endDate" />
+
+      <input type="text" class="toolbar-input search-input" id="searchInput" placeholder="Cari PO / supplier..." />
+    </div>
+  </div>
+
+  <!-- TABLE -->
+  <div class="card">
+    <div class="table-wrapper">
+      <table class="table">
+        <!-- COLUMN -->
+        <colgroup>
+          <col class="col-invoice" />
+
+          <col class="col-date" />
+
+          <col class="col-customer" />
+
+          <col class="col-payment" />
+
+          <col class="col-total" />
+
+          <col class="col-status" />
+        </colgroup>
+
+        <!-- HEAD -->
+        <thead>
+          <tr>
+            <th>
+              <div class="th-content">
+                No PO
+
+                <span class="resize-handle"></span>
+              </div>
+            </th>
+
+            <th>
+              <div class="th-content">
+                Tanggal
+
+                <span class="resize-handle"></span>
+              </div>
+            </th>
+
+            <th>
+              <div class="th-content">
+                Supplier
+
+                <span class="resize-handle"></span>
+              </div>
+            </th>
+
+            <th>
+              <div class="th-content">
+                Pembayaran
+
+                <span class="resize-handle"></span>
+              </div>
+            </th>
+
+            <th>
+              <div class="th-content">
+                Total
+
+                <span class="resize-handle"></span>
+              </div>
+            </th>
+
+            <th>
+              <div class="th-content">
+                Status
+
+                <span class="resize-handle"></span>
+              </div>
+            </th>
+          </tr>
+        </thead>
+
+        <!-- BODY -->
+        <tbody id="pembelianTableBody">
+          <tr>
+            <td colspan="6" class="empty-cell">Tidak ada data</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="table-footer">
+      <div class="table-info" id="tableInfo">Menampilkan 0 data</div>
+
+      <div class="pagination" id="pagination"></div>
+    </div>
+  </div>
+</div>

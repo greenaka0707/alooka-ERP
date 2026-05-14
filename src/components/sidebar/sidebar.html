@@ -1,0 +1,155 @@
+<aside class="sidebar">
+  <!-- =========================
+       LOGO
+  ========================= -->
+
+  <div class="sidebar-logo">ALOOKA POS</div>
+
+  <!-- =========================
+       MAIN MENU
+  ========================= -->
+
+  <nav class="sidebar-menu">
+    <div class="sidebar-link" data-route="/" onclick="window.navigate('/')">
+      <span class="sidebar-link-icon">
+        <i data-lucide="layout-dashboard"></i>
+      </span>
+
+      <span class="sidebar-link-text"> Dashboard </span>
+    </div>
+  </nav>
+
+  <div class="sidebar-divider"></div>
+
+  <!-- =========================
+       TRANSAKSI
+  ========================= -->
+
+  <nav class="sidebar-menu">
+    <div class="sidebar-link" data-route="/penjualan" onclick="window.navigate('/penjualan')">
+      <span class="sidebar-link-icon">
+        <i data-lucide="shopping-cart"></i>
+      </span>
+
+      <span class="sidebar-link-text"> Penjualan </span>
+    </div>
+
+    <div class="sidebar-link" data-route="/pembelian" onclick="window.navigate('/pembelian')">
+      <span class="sidebar-link-icon">
+        <i data-lucide="shopping-bag"></i>
+      </span>
+
+      <span class="sidebar-link-text"> Pembelian </span>
+    </div>
+
+    <div class="sidebar-link" data-route="/produksi" onclick="window.navigate('/produksi')">
+      <span class="sidebar-link-icon">
+        <i data-lucide="settings-2"></i>
+      </span>
+
+      <span class="sidebar-link-text"> Produksi </span>
+    </div>
+  </nav>
+
+  <div class="sidebar-divider"></div>
+
+  <!-- =========================
+       INVENTORY
+  ========================= -->
+
+  <div class="sidebar-collapse active">
+    <div class="sidebar-collapse-header">
+      <div class="sidebar-collapse-left">
+        <span class="sidebar-link-icon">
+          <i data-lucide="package-search"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Inventory </span>
+      </div>
+
+      <span class="sidebar-collapse-arrow">
+        <i data-lucide="chevron-down"></i>
+      </span>
+    </div>
+
+    <div class="sidebar-collapse-body">
+      <div class="sidebar-link sidebar-child" data-route="/produk" onclick="window.navigate('/produk')">
+        <span class="sidebar-link-icon">
+          <i data-lucide="package-search"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Produk </span>
+      </div>
+
+      <div class="sidebar-link sidebar-child" data-route="/stok" onclick="window.navigate('/stok')">
+        <span class="sidebar-link-icon">
+          <i data-lucide="archive"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Stok </span>
+      </div>
+
+      <div class="sidebar-link sidebar-child" data-route="/arus-stok" onclick="window.navigate('/arus-stok')">
+        <span class="sidebar-link-icon">
+          <i data-lucide="arrow-left-right"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Arus Stok </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================
+       KAS & BANK
+  ========================= -->
+
+  <div class="sidebar-collapse">
+    <div class="sidebar-collapse-header">
+      <div class="sidebar-collapse-left">
+        <span class="sidebar-link-icon">
+          <i data-lucide="landmark"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Kas & Bank </span>
+      </div>
+
+      <span class="sidebar-collapse-arrow">
+        <i data-lucide="chevron-down"></i>
+      </span>
+    </div>
+
+    <div class="sidebar-collapse-body">
+      <div class="sidebar-link sidebar-child" data-route="/hutang" onclick="window.navigate('/hutang')">
+        <span class="sidebar-link-icon">
+          <i data-lucide="receipt"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Hutang </span>
+      </div>
+
+      <div class="sidebar-link sidebar-child" data-route="/piutang" onclick="window.navigate('/piutang')">
+        <span class="sidebar-link-icon">
+          <i data-lucide="wallet"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Piutang </span>
+      </div>
+
+      <div class="sidebar-link sidebar-child" data-route="/arus-kas" onclick="window.navigate('/arus-kas')">
+        <span class="sidebar-link-icon">
+          <i data-lucide="chart-column"></i>
+        </span>
+
+        <span class="sidebar-link-text"> Arus Kas </span>
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar-divider"></div>
+
+  <!-- =========================
+       MASTER
+  ========================= -->
+
+  <div class="sidebar-section-title">MASTER</div>
+</aside>

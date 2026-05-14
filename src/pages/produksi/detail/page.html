@@ -1,0 +1,155 @@
+<div class="page-container">
+  <!-- =========================
+       HEADER
+  ========================= -->
+
+  <div class="detail-header">
+    <!-- LEFT -->
+
+    <div>
+      <button class="btn-back" onclick="window.navigate('/produksi')">Kembali</button>
+
+      <h1 class="page-title">Detail Produksi</h1>
+
+      <p class="page-subtitle" id="produksiText">No Produksi -</p>
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="detail-actions">
+      <button class="btn-outline" id="btnInputHasil">Input Hasil</button>
+
+      <button class="btn-outline" id="btnEdit">Edit</button>
+
+      <button class="btn-danger" id="btnVoid">Void</button>
+    </div>
+  </div>
+
+  <!-- =========================
+       INFO GRID
+  ========================= -->
+
+  <div class="detail-grid">
+    <!-- LEFT -->
+
+    <div class="card">
+      <div class="section-title">Informasi Produksi</div>
+
+      <div class="detail-list">
+        <div class="detail-item">
+          <span> Produk Hasil </span>
+
+          <strong id="produkText"> - </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Tanggal </span>
+
+          <strong id="tanggalText"> - </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Target Produksi </span>
+
+          <strong id="targetText"> 0 kg </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Hasil Produksi </span>
+
+          <strong id="hasilText"> 0 kg </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Status </span>
+
+          <strong id="statusText"> - </strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="card">
+      <div class="section-title">Progress Produksi</div>
+
+      <div class="progress-card">
+        <!-- TEXT -->
+
+        <div class="progress-info">
+          <span id="progressLabel"> 0 / 0 kg </span>
+
+          <strong id="progressPercent"> 0% </strong>
+        </div>
+
+        <!-- BAR -->
+
+        <div class="progress-bar large">
+          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+
+        <!-- STATUS -->
+
+        <div class="progress-status" id="progressStatus">Menunggu Produksi</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================
+       BAHAN BAKU
+  ========================= -->
+
+  <div class="card">
+    <div class="section-title">Bahan Baku</div>
+
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Produk</th>
+
+            <th>Qty</th>
+
+            <th>HPP</th>
+
+            <th>Subtotal</th>
+          </tr>
+        </thead>
+
+        <tbody id="bahanBody">
+          <tr>
+            <td colspan="4" class="empty-cell">Tidak ada bahan</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- =========================
+       HASIL PRODUKSI
+  ========================= -->
+
+  <div class="card">
+    <div class="section-title">Hasil Produksi</div>
+
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Tanggal</th>
+
+            <th>Qty Hasil</th>
+
+            <th>Keterangan</th>
+          </tr>
+        </thead>
+
+        <tbody id="hasilBody">
+          <tr>
+            <td colspan="3" class="empty-cell">Belum ada hasil produksi</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

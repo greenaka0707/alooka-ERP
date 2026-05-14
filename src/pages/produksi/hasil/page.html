@@ -1,0 +1,162 @@
+<div class="page-container">
+  <!-- =========================
+       HEADER
+  ========================= -->
+
+  <div class="detail-header">
+    <!-- LEFT -->
+
+    <div>
+      <button class="btn-back" onclick="window.history.back()">Kembali</button>
+
+      <h1 class="page-title">Input Hasil Produksi</h1>
+
+      <p class="page-subtitle" id="produksiText">No Produksi -</p>
+    </div>
+  </div>
+
+  <!-- =========================
+       INFO GRID
+  ========================= -->
+
+  <div class="detail-grid">
+    <!-- LEFT -->
+
+    <div class="card">
+      <div class="section-title">Informasi Produksi</div>
+
+      <div class="detail-list">
+        <div class="detail-item">
+          <span> Produk Hasil </span>
+
+          <strong id="produkText"> - </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Target Produksi </span>
+
+          <strong id="targetText"> 0 kg </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Total Hasil </span>
+
+          <strong id="hasilText"> 0 kg </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Sisa Produksi </span>
+
+          <strong id="sisaText"> 0 kg </strong>
+        </div>
+
+        <div class="detail-item">
+          <span> Status </span>
+
+          <strong id="statusText"> - </strong>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="card">
+      <div class="section-title">Progress Produksi</div>
+
+      <div class="progress-card">
+        <!-- TEXT -->
+
+        <div class="progress-info">
+          <span id="progressLabel"> 0 / 0 kg </span>
+
+          <strong id="progressPercent"> 0% </strong>
+        </div>
+
+        <!-- BAR -->
+
+        <div class="progress-bar large">
+          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+
+        <!-- STATUS -->
+
+        <div class="progress-status" id="progressStatus">Menunggu produksi</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================
+       FORM INPUT
+  ========================= -->
+
+  <div class="card">
+    <div class="section-title">Input Hasil</div>
+
+    <div class="form-grid-2">
+      <!-- TANGGAL -->
+
+      <div class="form-group">
+        <label> Tanggal </label>
+
+        <input type="date" class="input" id="tanggal" />
+      </div>
+
+      <!-- QTY -->
+
+      <div class="form-group">
+        <label> Qty Hasil (kg) </label>
+
+        <input type="number" class="input" id="qtyHasil" placeholder="0" />
+      </div>
+    </div>
+
+    <!-- KETERANGAN -->
+
+    <div class="form-group">
+      <label> Keterangan </label>
+
+      <textarea
+        class="textarea"
+        id="keterangan"
+        rows="4"
+        placeholder="
+          Catatan hasil produksi...
+        "
+      ></textarea>
+    </div>
+
+    <!-- ACTION -->
+
+    <div class="form-actions">
+      <button class="btn-primary" id="btnSimpan">Simpan Hasil</button>
+    </div>
+  </div>
+
+  <!-- =========================
+       HISTORY
+  ========================= -->
+
+  <div class="card">
+    <div class="section-title">Riwayat Hasil Produksi</div>
+
+    <div class="table-wrapper">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Tanggal</th>
+
+            <th>Qty Hasil</th>
+
+            <th>Keterangan</th>
+          </tr>
+        </thead>
+
+        <tbody id="hasilBody">
+          <tr>
+            <td colspan="3" class="empty-cell">Belum ada hasil produksi</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,80 @@
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* =========================
+   PRODUCT TABLE
+========================= */
+
+.table-product {
+  width: 100%;
+
+  table-layout: fixed;
+}
+
+.table th {
+  text-align: center;
+}
+
+.table-product th,
+.table-product td {
+  padding: 12px 10px;
+
+  white-space: nowrap;
+}
+
+/* =========================
+   COLUMN
+========================= */
+
+.table-product .col-no {
+  width: 40px;
+
+  min-width: 40px;
+
+  max-width: 40px;
+
+  text-align: center;
+}
+
+.table-product .col-code {
+  width: 120px;
+}
+
+.table-product .col-name {
+  width: 280px;
+}
+
+.table-product .col-category {
+  width: 180px;
+}
+
+.table-product .col-unit {
+  width: 70px;
+
+  text-align: center;
+}
+
+.table-product .col-status {
+  width: 90px;
+
+  text-align: center;
+}
+
+.table-product .col-action {
+  width: 90px;
+
+  text-align: center;
+}
+
+.table-product .col-stock,
+.table-product .col-asset,
+.table-product .col-price {
+  width: 140px;
+
+  text-align: right;
+}

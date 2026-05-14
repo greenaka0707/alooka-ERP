@@ -1,0 +1,89 @@
+<div class="page-container">
+  <!-- ======================
+       HEADER
+  ======================= -->
+
+  <div class="page-header">
+    <h1 class="page-title">Produk</h1>
+
+    <button class="btn-primary" id="btnTambahProduk">
+      <i class="ph ph-plus-circle"></i>
+
+      Tambah Produk
+    </button>
+  </div>
+
+  <!-- ======================
+       TABS
+  ======================= -->
+
+  <div class="page-tabs">
+    <button class="tab-button active" data-tab="list">List Produk</button>
+
+    <button class="tab-button" data-tab="stok">Saldo Stok</button>
+  </div>
+
+  <!-- ======================
+       LIST PRODUK
+  ======================= -->
+
+  <div class="tab-content active" id="tab-list">
+    <div class="card">
+      <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr>
+              <th class="col-no text-center">No</th>
+
+              <th class="col-code">Kode</th>
+
+              <th class="col-name">Nama Produk</th>
+
+              <th class="col-category">Kategori</th>
+
+              <th class="col-unit text-center">Satuan</th>
+
+              <th class="col-status text-center">Status</th>
+
+              <th class="col-action text-center">Aksi</th>
+            </tr>
+          </thead>
+
+          <tbody id="produkListTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================
+       SALDO STOK
+  ======================= -->
+
+  <div class="tab-content" id="tab-stok">
+    <div class="card">
+      <div class="table-wrapper">
+        <table class="table">
+          <thead>
+            <tr>
+              <th class="col-no text-center">No</th>
+
+              <th class="col-code">Kode</th>
+
+              <th class="col-name">Nama Produk</th>
+
+              <th class="col-unit text-center">Satuan</th>
+
+              <th class="col-stock text-right">Saldo Stok</th>
+
+              <th class="col-asset text-right">Nilai Aset</th>
+
+              <th class="col-price text-right">Harga Jual</th>
+            </tr>
+          </thead>
+
+          <tbody id="produkStockTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,207 @@
+<div class="page-container">
+  <!-- =========================
+       HEADER
+  ========================= -->
+
+  <div class="page-header">
+    <div>
+      <h1 class="page-title">Tambah Produksi</h1>
+
+      <p class="page-subtitle">Buat proses produksi baru</p>
+    </div>
+  </div>
+
+  <!-- =========================
+       FORM GRID
+  ========================= -->
+
+  <div class="form-grid">
+    <!-- =========================
+         LEFT
+    ========================= -->
+
+    <div class="form-section">
+      <!-- =========================
+           INFORMASI
+      ========================= -->
+
+      <div class="card">
+        <div class="section-title">Informasi Produksi</div>
+
+        <div class="form-grid-2">
+          <!-- TANGGAL -->
+
+          <div class="form-group">
+            <label> Tanggal </label>
+
+            <input type="date" class="input" id="tanggal" />
+          </div>
+
+          <!-- NO PRODUKSI -->
+
+          <div class="form-group">
+            <label> No Produksi </label>
+
+            <input type="text" class="input" id="noProduksi" readonly />
+          </div>
+
+          <!-- PRODUK HASIL -->
+
+          <div class="form-group">
+            <label> Produk Hasil </label>
+
+            <select class="input" id="produkHasil">
+              <option value="">Pilih Produk</option>
+            </select>
+          </div>
+
+          <!-- TARGET -->
+
+          <div class="form-group">
+            <label> Target Produksi (kg) </label>
+
+            <input type="number" class="input" id="qtyTarget" placeholder="0" />
+          </div>
+
+          <!-- YIELD -->
+
+          <div class="form-group">
+            <label> Yield (%) </label>
+
+            <input type="number" class="input" id="yield" value="80" />
+          </div>
+
+          <!-- ESTIMASI -->
+
+          <div class="form-group">
+            <label> Estimasi Hasil </label>
+
+            <input type="text" class="input" id="estimasiHasil" readonly value="0 kg" />
+          </div>
+
+          <!-- BIAYA JASA -->
+
+          <div class="form-group">
+            <label> Biaya Jasa Roasting </label>
+
+            <input type="number" class="input" id="biayaJasa" placeholder="0" />
+          </div>
+
+          <!-- TOTAL ESTIMASI -->
+
+          <div class="form-group">
+            <label> Estimasi HPP / Kg </label>
+
+            <input type="text" class="input" id="estimasiHpp" readonly value="Rp 0" />
+          </div>
+        </div>
+
+        <!-- KETERANGAN -->
+
+        <div class="form-group">
+          <label> Keterangan </label>
+
+          <textarea class="textarea" id="keterangan" rows="4" placeholder="Catatan produksi..."></textarea>
+        </div>
+      </div>
+
+      <!-- =========================
+           BAHAN BAKU
+      ========================= -->
+
+      <div class="card">
+        <div class="section-header">
+          <div class="section-title">Bahan Baku</div>
+
+          <button type="button" class="btn-outline" id="btnTambahBahan">Tambah Bahan</button>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Produk</th>
+
+                <th>Stok</th>
+
+                <th>Qty</th>
+
+                <th>HPP</th>
+
+                <th>Subtotal</th>
+
+                <th>Aksi</th>
+              </tr>
+            </thead>
+
+            <tbody id="bahanTableBody">
+              <tr>
+                <td colspan="6" class="empty-cell">Belum ada bahan</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================
+         RIGHT
+    ========================= -->
+
+    <div class="summary-section">
+      <!-- STATUS -->
+
+      <div class="card">
+        <div class="section-title">Status</div>
+
+        <div class="status-preview">
+          <span class="status-badge status-pending"> Pending Kirim </span>
+        </div>
+      </div>
+
+      <!-- RINGKASAN -->
+
+      <div class="card">
+        <div class="section-title">Ringkasan Produksi</div>
+
+        <div class="summary-list">
+          <div class="summary-item">
+            <span> Total Bahan </span>
+
+            <strong id="totalBahan"> 0 item </strong>
+          </div>
+
+          <div class="summary-item">
+            <span> Total Qty </span>
+
+            <strong id="totalQty"> 0 kg </strong>
+          </div>
+
+          <div class="summary-item">
+            <span> Estimasi Hasil </span>
+
+            <strong id="summaryHasil"> 0 kg </strong>
+          </div>
+
+          <div class="summary-item">
+            <span> Biaya Jasa </span>
+
+            <strong id="summaryBiayaJasa"> Rp 0 </strong>
+          </div>
+
+          <div class="summary-item total">
+            <span> Total HPP </span>
+
+            <strong id="totalHpp"> Rp 0 </strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTION -->
+
+      <div class="card">
+        <button class="btn-primary btn-full" id="btnSimpan">Simpan Produksi</button>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,79 @@
+/* =========================
+  font-size: 14px;
+
+  font-weight: 500;
+
+  color: #64748b;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: #2563eb;
+}
+
+.tab-btn.active {
+  color: #2563eb;
+
+  font-weight: 600;
+}
+
+/* =========================
+   ACTIVE LINE
+========================= */
+
+.tab-btn.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: -1px;
+
+  width: 100%;
+
+  height: 2px;
+
+  background: #2563eb;
+
+  border-radius: 999px;
+}
+
+/* =========================
+   SMALL TAB
+========================= */
+
+.page-tabs.sm {
+  gap: 18px;
+}
+
+.page-tabs.sm .tab-btn {
+  font-size: 13px;
+
+  padding-bottom: 10px;
+}
+
+/* =========================
+   SCROLLABLE TAB
+========================= */
+
+.page-tabs.scrollable {
+  overflow-x: auto;
+
+  overflow-y: hidden;
+
+  flex-wrap: nowrap;
+
+  scrollbar-width: none;
+}
+
+.page-tabs.scrollable::-webkit-scrollbar {
+  display: none;
+}
+
+.page-tabs.scrollable .tab-btn {
+  white-space: nowrap;
+}
